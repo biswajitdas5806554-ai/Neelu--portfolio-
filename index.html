@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard UI</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f4f7fb;
+}
+
+header{
+    background:#007bff;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+.container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    margin:0 0 10px;
+}
+
+button{
+    background:#007bff;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:5px;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h2>Passenger Dashboard</h2>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h3>Book Ride</h3>
+        <p>Select your pickup and drop location</p>
+        <button>Book Now</button>
+    </div>
+
+    <div class="card">
+        <h3>My Trips</h3>
+        <p>View your previous trips</p>
+        <button>View</button>
+    </div>
+
+    <div class="card">
+        <h3>Payments</h3>
+        <p>Manage your payment methods</p>
+        <button>Manage</button>
+    </div>
+</div>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neelu Dynamic UI</title>
+<style>
+
+body{
+    margin:0;
+    font-family: Arial;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    
+    /* Animated Gradient Background */
+    background: linear-gradient(-45deg, #ff6b6b, #6bffb8, #6b9bff, #ff6be3);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+}
+
+@keyframes gradientBG {
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.box{
+    text-align:center;
+    background: rgba(0,0,0,0.3);
+    padding:40px;
+    border-radius:15px;
+    backdrop-filter: blur(10px);
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="box">
+    <h1>Neelu Web 🔥</h1>
+    <p>Modern Color Changing UI</p>
+    <button onclick="changeColor()">Change Color</button>
+</div>
+
+<script>
+function changeColor(){
+    const colors = ["#ff6b6b","#6bffb8","#6b9bff","#ff6be3","#ffa500"];
+    document.body.style.background = colors[Math.floor(Math.random()*colors.length)];
+}
+</script>
+
+</body>
+</html>
