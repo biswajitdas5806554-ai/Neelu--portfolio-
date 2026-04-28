@@ -1,141 +1,160 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dashboard UI</title>
-<style>
-body{
-    margin:0;
-    font-family:Arial;
-    background:#f4f7fb;
-}
-
-header{
-    background:#007bff;
-    color:white;
-    padding:15px;
-    text-align:center;
-}
-
-.container{
-    display:grid;
-    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
-    padding:20px;
-}
-
-.card{
-    background:white;
-    padding:20px;
-    border-radius:10px;
-    box-shadow:0 5px 15px rgba(0,0,0,0.1);
-}
-
-.card h3{
-    margin:0 0 10px;
-}
-
-button{
-    background:#007bff;
-    color:white;
-    border:none;
-    padding:10px;
-    border-radius:5px;
-    cursor:pointer;
-}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neelu | 3D Portfolio</title>
+  <meta
+    name="description"
+    content="Modern responsive portfolio website with 3D animation, dark mode, and interview UI."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
 
-<header>
-    <h2>Passenger Dashboard</h2>
-</header>
+  <header class="site-header glass">
+    <a class="brand" href="#hero">Neelu.dev</a>
+    <nav class="nav" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#interview">Interview UI</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+      <span class="sun">☀️</span>
+      <span class="moon">🌙</span>
+    </button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open mobile menu">☰</button>
+  </header>
 
-<div class="container">
-    <div class="card">
-        <h3>Book Ride</h3>
-        <p>Select your pickup and drop location</p>
-        <button>Book Now</button>
-    </div>
+  <main>
+    <section id="hero" class="section hero">
+      <div class="hero-content">
+        <p class="kicker">Creative Frontend Engineer</p>
+        <h1 class="headline">Building immersive digital experiences with modern web tech.</h1>
+        <p class="subtext">
+          I craft smooth, responsive, and user-focused products powered by HTML, CSS, JavaScript,
+          and animation libraries like GSAP and Three.js.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn primary">View Projects</a>
+          <a href="#contact" class="btn ghost">Hire Me</a>
+        </div>
+      </div>
+      <div class="hero-card glass float-3d">
+        <h3>Now Building</h3>
+        <ul>
+          <li>3D Product Landing Pages</li>
+          <li>Performance-focused UI Systems</li>
+          <li>Interactive Interview Dashboards</li>
+        </ul>
+      </div>
+    </section>
 
-    <div class="card">
-        <h3>My Trips</h3>
-        <p>View your previous trips</p>
-        <button>View</button>
-    </div>
+    <section id="about" class="section reveal">
+      <h2>About Me</h2>
+      <p>
+        I'm a portfolio-focused web developer who blends clean design, animation, and accessibility.
+        My goal is to transform product ideas into fast, elegant interfaces that feel premium on
+        both desktop and mobile.
+      </p>
+    </section>
 
-    <div class="card">
-        <h3>Payments</h3>
-        <p>Manage your payment methods</p>
-        <button>Manage</button>
-    </div>
-</div>
+    <section id="skills" class="section reveal">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <article class="skill-card glass"><h3>Frontend</h3><p>HTML5, CSS3, JavaScript (ES6+), TypeScript</p></article>
+        <article class="skill-card glass"><h3>Frameworks</h3><p>React, Next.js, Tailwind, GSAP</p></article>
+        <article class="skill-card glass"><h3>3D & Motion</h3><p>Three.js, WebGL basics, parallax systems</p></article>
+        <article class="skill-card glass"><h3>Tools</h3><p>GitHub, Figma, Vite, Lighthouse optimization</p></article>
+      </div>
+    </section>
 
-</body>
-</html>
+    <section id="projects" class="section reveal">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project-card glass tilt">
+          <h3>FinVerse Dashboard</h3>
+          <p>Live data dashboard with animated chart transitions and modular components.</p>
+          <a href="#" aria-label="Open FinVerse project">Explore →</a>
+        </article>
+        <article class="project-card glass tilt">
+          <h3>Nova Commerce</h3>
+          <p>Responsive storefront with micro-interactions, dynamic themes, and AR-ready product pages.</p>
+          <a href="#" aria-label="Open Nova Commerce project">Explore →</a>
+        </article>
+        <article class="project-card glass tilt">
+          <h3>Interview Companion</h3>
+          <p>Interview prep UI featuring timers, confidence tracking, and feedback analytics.</p>
+          <a href="#" aria-label="Open Interview Companion project">Explore →</a>
+        </article>
+      </div>
+    </section>
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Neelu Dynamic UI</title>
-<style>
+    <section id="interview" class="section reveal">
+      <h2>Interview UI</h2>
+      <div class="interview-ui glass">
+        <aside class="interview-sidebar">
+          <h3>Session Flow</h3>
+          <ol>
+            <li class="active">Introduction</li>
+            <li>Technical Round</li>
+            <li>System Design</li>
+            <li>Behavioral Round</li>
+            <li>Summary</li>
+          </ol>
+        </aside>
+        <div class="interview-main">
+          <div class="question-card">
+            <p class="label">Current Question</p>
+            <h3>How would you optimize a slow rendering dashboard?</h3>
+            <p>
+              I would profile bottlenecks, reduce unnecessary re-renders, code-split heavy modules,
+              and optimize paint-heavy CSS effects with GPU-friendly transforms.
+            </p>
+          </div>
+          <div class="stats-row">
+            <div class="stat"><span>08:32</span><small>Time Left</small></div>
+            <div class="stat"><span>92%</span><small>Confidence</small></div>
+            <div class="stat"><span>4/5</span><small>Answered</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-body{
-    margin:0;
-    font-family: Arial;
-    height:100vh;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    color:white;
-    
-    /* Animated Gradient Background */
-    background: linear-gradient(-45deg, #ff6b6b, #6bffb8, #6b9bff, #ff6be3);
-    background-size: 400% 400%;
-    animation: gradientBG 10s ease infinite;
-}
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <form class="contact-form glass">
+        <label>
+          Name
+          <input type="text" name="name" placeholder="Your name" required />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="4" placeholder="Let's work together..." required></textarea>
+        </label>
+        <button type="submit" class="btn primary">Send Message</button>
+      </form>
+    </section>
+  </main>
 
-@keyframes gradientBG {
-    0%{background-position:0% 50%;}
-    50%{background-position:100% 50%;}
-    100%{background-position:0% 50%;}
-}
+  <footer class="site-footer">© <span id="year"></span> Neelu • Crafted with motion & purpose</footer>
 
-.box{
-    text-align:center;
-    background: rgba(0,0,0,0.3);
-    padding:40px;
-    border-radius:15px;
-    backdrop-filter: blur(10px);
-}
-
-button{
-    padding:10px 20px;
-    border:none;
-    border-radius:5px;
-    cursor:pointer;
-    margin-top:10px;
-}
-
-</style>
-</head>
-<body>
-
-<div class="box">
-    <h1>Neelu Web 🔥</h1>
-    <p>Modern Color Changing UI</p>
-    <button onclick="changeColor()">Change Color</button>
-</div>
-
-<script>
-function changeColor(){
-    const colors = ["#ff6b6b","#6bffb8","#6b9bff","#ff6be3","#ffa500"];
-    document.body.style.background = colors[Math.floor(Math.random()*colors.length)];
-}
-</script>
-
+  <script src="https://cdn.jsdelivr.net/npm/three@0.163.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
